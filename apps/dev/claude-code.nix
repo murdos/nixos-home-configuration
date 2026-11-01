@@ -112,8 +112,4 @@ with pkgs;
       };
     };
   };
-
-  home.packages = [
-    gh # GitHub CLI
-  ];
 }
