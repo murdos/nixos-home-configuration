@@ -15,6 +15,7 @@ with pkgs;
     picard
     chromaprint
     sound-juicer
+    opencloud-desktop
     keepassxc
     proton-vpn
     pdftk # for manipulating pdfs

@@ -29,6 +29,11 @@ let
       condition = lib.elem pkgs.synology-drive-client config.home.packages;
     }
     {
+      pkg = pkgs.opencloud-desktop;
+      desktopFile = "opencloud.desktop";
+      condition = lib.elem pkgs.opencloud-desktop config.home.packages;
+    }
+    {
       pkg = pkgs.localsend;
       desktopFile = "LocalSend.desktop";
       condition = lib.elem pkgs.localsend config.home.packages;
