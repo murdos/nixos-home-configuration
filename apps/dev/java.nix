@@ -17,7 +17,7 @@ with pkgs;
 
   home.packages = [
     jbang
-    jetbrains.idea
+    intellij-idea
     maven
     mvnd
     async-profiler
